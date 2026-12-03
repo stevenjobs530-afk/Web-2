@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useLayoutEffect, useState } from "react";
+import { flushSync } from "react-dom";
 import { content, type Lang } from "./data/content";
 import { Nav } from "./sections/Nav";
 import { Hero } from "./sections/Hero";
@@ -45,25 +46,78 @@ export default function App() {
   }, [lang, t]);
 
   // Returning from a detail page lands on its card (e.g. #project-uk-retail).
-  useEffect(() => {
+  // Scroll before the first paint, so the page never shows the top and then jumps;
+  // keep it there while late content settles.
+  useLayoutEffect(() => {
     const id = decodeURIComponent(location.hash.slice(1));
     if (!id) return;
-    const timer = window.setTimeout(() => {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    const land = () => {
       const target = document.getElementById(id);
-      if (!target) return;
-      // The Apple film is a tall scroll scene; land where its copy is fully open.
-      const extra = id === "project-apple-app-store" ? target.offsetHeight - window.innerHeight : -96;
-      window.scrollTo({ top: target.getBoundingClientRect().top + window.scrollY + extra, behavior: "auto" });
-    }, 120);
-    return () => window.clearTimeout(timer);
+      if (!target) return null;
+      // Scroll-film cards (and the Apple film) only show their copy part-way through the scene:
+      // land where the copy is fully open, not on an empty frame.
+      const extra =
+        id === "project-apple-app-store"
+          ? target.offsetHeight - window.innerHeight
+          : target.classList.contains("cinema")
+            ? target.offsetHeight * 0.72 - window.innerHeight
+            : -96;
+      const top = target.getBoundingClientRect().top + window.scrollY + extra;
+      window.scrollTo({ top, behavior: "auto" });
+      return top;
+    };
+    if (land() === null) return;
+    // Drop the #fragment so the browser does not run its own anchor scroll on top of ours.
+    history.replaceState(history.state, "", location.pathname + location.search);
+    // Late fonts and images can resize content above the card (and the browser's scroll
+    // anchoring then shifts the page). Until the visitor touches anything, re-land in the
+    // same frame (ResizeObserver runs before paint), so the card does not visibly move.
+    let touched = false;
+    const onTouch = () => {
+      touched = true;
+    };
+    const inputs = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
+    inputs.forEach((type) => window.addEventListener(type, onTouch, { passive: true, once: true }));
+    const observer = new ResizeObserver(() => {
+      if (!touched) land();
+    });
+    // Watch each section and its children: one block can shrink while another grows.
+    document.querySelectorAll("main > *, main > * > *").forEach((el) => observer.observe(el));
+    const stop = window.setTimeout(() => observer.disconnect(), 2500);
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(stop);
+      inputs.forEach((type) => window.removeEventListener(type, onTouch));
+    };
   }, []);
+
+  // Language switch: a short crossfade of the page instead of an instant text swap.
+  const toggleLanguage = () => {
+    const next = lang === "en" ? "zh" : "en";
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const doc = document as Document & {
+      startViewTransition?: (arg: { update: () => void; types?: string[] } | (() => void)) => unknown;
+    };
+    if (!doc.startViewTransition) {
+      setLang(next);
+      return;
+    }
+    const update = () => flushSync(() => setLang(next));
+    try {
+      doc.startViewTransition({ update, types: [reduce ? "reduce" : "lang"] });
+    } catch {
+      // Older engines take only a callback.
+      doc.startViewTransition(update);
+    }
+  };
 
   return (
     <>
       <a className="skip-link" href="#education">
         {lang === "zh" ? "跳到主要内容" : "Skip to content"}
       </a>
-      <Nav t={t} onToggleLanguage={() => setLang((l) => (l === "en" ? "zh" : "en"))} />
+      <Nav t={t} onToggleLanguage={toggleLanguage} />
       <main className={lang === "zh" ? "lang-zh" : undefined}>
         <Hero t={t} />
         <IdCard t={t} />

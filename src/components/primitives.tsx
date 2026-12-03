@@ -2,6 +2,8 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
 import { motion, useReducedMotion, useTransform, type MotionValue } from "motion/react";
 
 export const ease = [0.22, 1, 0.36, 1] as const;
+/** Expand / collapse curve shared by every element that grows out of, or shrinks back into, another. */
+export const easeExpand = [0.32, 0.72, 0, 1] as const;
 
 export function asset(path: string) {
   return `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
@@ -20,12 +22,12 @@ export function cx(...parts: Array<string | false | null | undefined>) {
   return parts.filter(Boolean).join(" ");
 }
 
-/** Blurred fade-up used for every entrance on the page. */
+/** Fade-up used for every entrance on the page (transform + opacity only, so long pages stay smooth). */
 export function Reveal({
   children,
   className,
   delay = 0,
-  y = 26,
+  y = 20,
   id,
 }: {
   children: ReactNode;
@@ -40,10 +42,10 @@ export function Reveal({
     <motion.div
       id={id}
       className={className}
-      initial={reduce ? false : { opacity: 0, y, filter: "blur(6px)" }}
-      whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+      initial={reduce ? false : { opacity: 0, y }}
+      whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      transition={{ duration: 0.9, delay, ease }}
+      transition={{ duration: 0.6, delay, ease }}
     >
       {children}
     </motion.div>

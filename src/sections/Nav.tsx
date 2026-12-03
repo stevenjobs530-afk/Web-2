@@ -87,7 +87,16 @@ export function Nav({ t, onToggleLanguage }: { t: Content; onToggleLanguage: () 
                     go(id);
                   }}
                 >
-                  {label}
+                  {active === id ? (
+                    // One pill that slides between items instead of jumping (shared layoutId).
+                    <motion.span
+                      layoutId="nav-active-pill"
+                      className="nav__active"
+                      aria-hidden="true"
+                      transition={{ type: "spring", stiffness: 380, damping: 34, mass: 0.9 }}
+                    />
+                  ) : null}
+                  <span className="nav__label">{label}</span>
                 </a>
               </li>
             ))}
@@ -123,7 +132,7 @@ export function Nav({ t, onToggleLanguage }: { t: Content; onToggleLanguage: () 
               </div>
               <ul className="mt-6 grid gap-1">
                 {t.nav.items.map(([id, label], index) => (
-                  <motion.li key={id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08 + index * 0.04, ease }}>
+                  <motion.li key={id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.18 + index * 0.025, duration: 0.4, ease }}>
                     <a
                       href={`#${id}`}
                       className="sheet__link"

@@ -25,8 +25,8 @@ function Schools({ schools, side, reduce }: { schools: School[]; side: "left" | 
         <motion.li
           key={school.id}
           className={`id-card__school id-card__school--${school.id}`}
-          initial={reduce ? { opacity: 0 } : { opacity: 0, y: 18, filter: "blur(6px)" }}
-          whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+          initial={reduce ? { opacity: 0 } : { opacity: 0, y: 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.6 }}
           transition={{ duration: 0.9, delay: 0.5 + i * 0.15, ease }}
         >
@@ -203,8 +203,8 @@ export function IdCard({ t }: { t: Content }) {
               className="id-card__tip"
               role="dialog"
               aria-label={tip.title}
-              initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16, scale: 0.96, filter: "blur(6px)" }}
-              animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
+              initial={reduce ? { opacity: 0 } : { opacity: 0, y: 16, scale: 0.96 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={reduce ? { opacity: 0 } : { opacity: 0, y: 10, scale: 0.97 }}
               transition={{ duration: 0.6, ease }}
               onPointerDown={(event) => event.stopPropagation()}

@@ -23,9 +23,9 @@ export function Hero({ t }: { t: Content }) {
     reduce
       ? {}
       : {
-          initial: { opacity: 0, y: 18, filter: "blur(8px)" },
-          animate: { opacity: 1, y: 0, filter: "blur(0px)" },
-          transition: { duration: 1, delay, ease },
+          initial: { opacity: 0, y: 22 },
+          animate: { opacity: 1, y: 0 },
+          transition: { duration: 0.7, delay: delay * 0.6, ease },
         };
 
   const toggleVideo = () => {

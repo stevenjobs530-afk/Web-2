@@ -246,3 +246,71 @@ html.js .header, html.js .hero {visibility:visible}
 [data-credits] {translate:none !important; opacity:1 !important}
 }
 .bi {display:inline-flex; align-items:center; justify-content:center; line-height:1; vertical-align:-.125em} .bi > svg {display:block; width:1em; height:1em; flex:none}
+
+/* ================================================================== */
+/* Page transitions (View Transitions API; ignored where unsupported)  */
+/* Same block in src/styles.css, src/legacy/globals.css,               */
+/* byd/src/style.css and ding-fang/src/assets/site.css.                */
+/* ================================================================== */
+
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: zg-page-out 0.26s cubic-bezier(0.32, 0.72, 0, 1) both;
+}
+
+::view-transition-new(root) {
+  animation: zg-page-in 0.48s cubic-bezier(0.32, 0.72, 0, 1) 0.06s both;
+}
+
+/* Language switch: a plain, quick crossfade with no movement. */
+html:active-view-transition-type(lang)::view-transition-old(root) {
+  animation: zg-fade-out 0.18s ease both;
+}
+
+html:active-view-transition-type(lang)::view-transition-new(root) {
+  animation: zg-fade-in 0.22s ease both;
+}
+
+@keyframes zg-page-out {
+  to {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+}
+
+@keyframes zg-page-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+}
+
+@keyframes zg-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes zg-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Reduce Motion: keep the state change, drop movement and scaling. */
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: zg-fade-in 0.15s ease both !important;
+  }
+
+  ::view-transition-old(root) {
+    animation-name: zg-fade-out !important;
+  }
+}

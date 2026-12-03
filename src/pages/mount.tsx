@@ -1,5 +1,6 @@
 import { StrictMode, type ComponentType } from "react";
 import { createRoot } from "react-dom/client";
+import { flushSync } from "react-dom";
 import "@fontsource-variable/inter/wght.css";
 import "@fontsource-variable/inter/wght-italic.css";
 import "@fontsource/cormorant-garamond/latin-400-italic.css";
@@ -22,9 +23,13 @@ export function mountPage(Page: ComponentType<{ initialLanguage: Language }>) {
   };
   new MutationObserver(cleanTitle).observe(document.head, { subtree: true, childList: true, characterData: true });
 
-  createRoot(document.getElementById("root")!).render(
-    <StrictMode>
-      <Page initialLanguage={initialLanguage} />
-    </StrictMode>,
+  // Synchronous first render: an incoming page transition lands on content, not an empty root.
+  const root = createRoot(document.getElementById("root")!);
+  flushSync(() =>
+    root.render(
+      <StrictMode>
+        <Page initialLanguage={initialLanguage} />
+      </StrictMode>,
+    ),
   );
 }

@@ -71,9 +71,9 @@ export function Method({ t }: { t: Content }) {
                 <motion.span
                   key={active}
                   className="method__num"
-                  initial={{ opacity: 0, y: 24, filter: "blur(6px)" }}
-                  animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-                  exit={{ opacity: 0, y: -24, filter: "blur(6px)" }}
+                  initial={{ opacity: 0, y: 24 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -24 }}
                   transition={{ duration: 0.45, ease }}
                 >
                   0{active + 1}
