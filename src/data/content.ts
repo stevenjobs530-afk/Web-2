@@ -63,8 +63,7 @@ const en = {
     cta: "View my work",
     intro: "MSc Management graduate (Merit) from the University of Bristol, with interests in finance, risk and data analysis.",
     cvs: [
-      { label: "English CV", href: "cv/Zishun_Gao_CV_UK_2026.pdf", note: "PDF" },
-      { label: "Chinese CV", href: "cv/Zishun_Gao_CV_CN_2026.pdf", note: "PDF" },
+      { label: "Download CV", href: "cv/Zishun_Gao_CV_UK_2026.pdf", note: "PDF" },
     ],
     explore: "Explore",
     pause: "Pause background video",
@@ -347,8 +346,7 @@ const zh: Content = {
     cta: "查看作品",
     intro: "英国​布里斯托​大学​管理学​硕士​（Merit），​关注​金融、​风险​与数据​分析。",
     cvs: [
-      { label: "中文简历", href: "cv/Zishun_Gao_CV_CN_2026.pdf", note: "PDF" },
-      { label: "英文简历", href: "cv/Zishun_Gao_CV_UK_2026.pdf", note: "PDF" },
+      { label: "下载简历", href: "cv/Zishun_Gao_CV_CN_2026.pdf", note: "PDF" },
     ],
     explore: "继续了解",
     pause: "暂停背​景视频",
