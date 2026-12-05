@@ -65,13 +65,13 @@ export function Education({ t }: { t: Content }) {
         <Reveal className="tile tile--current" delay={0.1}>
           <span className="tile__glow tile__glow--violet" aria-hidden="true" />
           <p className="mono-label">
-            <span className="live-dot" aria-hidden="true" />
             {e.currentLabel}
           </p>
           <div className="mt-auto">
             <p className="tile__body">{e.currentSchool}</p>
             <h3 className="current-degree mt-2">{e.currentDegree}</h3>
             <p className="current-track mt-1">{e.currentTrack}</p>
+            <p className="mono-label mt-4">{e.currentResult}</p>
           </div>
         </Reveal>
       </div>

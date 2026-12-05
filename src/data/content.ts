@@ -61,7 +61,7 @@ const en = {
     accent: "Finance and risk,",
     tail: "read through careful data.",
     cta: "View my work",
-    intro: "MSc Management student at the University of Bristol, with interests in finance, risk and data analysis.",
+    intro: "MSc Management graduate (Merit) from the University of Bristol, with interests in finance, risk and data analysis.",
     cvs: [
       { label: "English CV", href: "cv/Zishun_Gao_CV_UK_2026.pdf", note: "PDF" },
       { label: "Chinese CV", href: "cv/Zishun_Gao_CV_CN_2026.pdf", note: "PDF" },
@@ -85,7 +85,7 @@ const en = {
     schools: [
       { id: "cufe", name: "Central University of Finance and Economics", degree: "Undergraduate", place: "Beijing" },
       { id: "victoria", name: "Victoria University", degree: "Undergraduate", place: "Melbourne" },
-      { id: "bristol", name: "University of Bristol", degree: "MSc Management", place: "Bristol" },
+      { id: "bristol", name: "University of Bristol", degree: "MSc Management · Merit", place: "Bristol" },
     ],
   },
   education: {
@@ -102,10 +102,11 @@ const en = {
     averageLabel: "Weighted average / 100 · 143 credits",
     gradesLabel: "Selected grades",
     grades: [["99", "International Economic Analysis"], ["97", "International Trade"], ["96", "Macroeconomics"], ["94", "Econometrics"]],
-    currentLabel: "Current study",
+    currentLabel: "Postgraduate · Awarded",
     currentSchool: "University of Bristol · 2025–2026",
     currentDegree: "MSc Management",
     currentTrack: "Digitalisation and Big Data",
+    currentResult: "Merit · Awarded 17 November 2026",
   },
   honours: {
     number: "02",
@@ -344,7 +345,7 @@ const zh: Content = {
     accent: "金融​与风险",
     tail: "方向​的数据​分析",
     cta: "查看作品",
-    intro: "英国​布里斯托​大学​管理学​硕士​在读，​关注​金融、​风险​与数据​分析。",
+    intro: "英国​布里斯托​大学​管理学​硕士​（Merit），​关注​金融、​风险​与数据​分析。",
     cvs: [
       { label: "中文简历", href: "cv/Zishun_Gao_CV_CN_2026.pdf", note: "PDF" },
       { label: "英文简历", href: "cv/Zishun_Gao_CV_UK_2026.pdf", note: "PDF" },
@@ -368,7 +369,7 @@ const zh: Content = {
     schools: [
       { id: "cufe", name: "中央​财经​大学", degree: "本科", place: "北京" },
       { id: "victoria", name: "维多利亚​大学", degree: "本科", place: "墨尔本" },
-      { id: "bristol", name: "布里斯托​大学", degree: "管理学​硕士", place: "布里斯托" },
+      { id: "bristol", name: "布里斯托​大学", degree: "管理学​硕士 · Merit", place: "布里斯托" },
     ],
   },
   education: {
@@ -385,10 +386,11 @@ const zh: Content = {
     averageLabel: "加权​平均​ /​ ​100 · 143​ 学分",
     gradesLabel: "精选​课程​成绩",
     grades: [["99", "国际​经济​分析"], ["97", "国际贸易"], ["96", "宏观​经济学"], ["94", "计量​经济学"]],
-    currentLabel: "当前学习",
+    currentLabel: "硕士 · 已获​学位",
     currentSchool: "英国​布里斯托​大学 · 2025–2026",
     currentDegree: "管理学​硕士",
     currentTrack: "数字化​与大数据",
+    currentResult: "Merit​（优良）​ · 2026年​11月​17日​授予",
   },
   honours: {
     number: "02",
