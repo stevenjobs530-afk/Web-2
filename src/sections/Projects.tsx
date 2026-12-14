@@ -275,7 +275,7 @@ function VoyageCinema({ f, lang }: { f: Content["projects"]["fitness"]; lang: La
 
 export function Projects({ t, lang }: { t: Content; lang: Lang }) {
   const p = t.projects;
-  const [retail, apple, research] = p.items;
+  const [retail, apple, research, studio] = p.items;
 
   return (
     <section id="projects" className="section">
@@ -285,6 +285,29 @@ export function Projects({ t, lang }: { t: Content; lang: Lang }) {
       <RetailCinema p={retail} read={p.read} lang={lang} />
       <AppleCinema p={apple} read={p.read} lang={lang} />
       <ResearchCinema p={research} read={p.read} questionnaire={p.questionnaire} lang={lang} />
+      <ScrollCinema id="project-fr21-studio">
+        {({ copyStyle, fadeStyle }) => (
+          <>
+            <img className="cinema__video cinema__still" src={asset("media/fr21-studio/demo-1.jpg")}
+              alt="" loading="lazy" decoding="async" style={{ objectPosition: "50% 57%" }} />
+            <div className="cinema__shade" aria-hidden="true" style={{ backgroundColor: "rgba(6, 30, 29, .26)" }} />
+            <motion.div className="cinema__copy" style={copyStyle}>
+              <p className="mono-label mono-label--dark">
+                <span className="mono-label__num">04</span>
+                {studio.type} · {studio.tools}
+              </p>
+              <h3 className="cinema__title">{studio.title}</h3>
+              <p className="cinema__body">{studio.description}</p>
+              <div className="cta-row">
+                <Cta href={caseStudyHref(studio.slug, lang)} tone="light">{p.read}</Cta>
+              </div>
+            </motion.div>
+            <motion.div className="cinema__path" style={fadeStyle}>
+              <Path steps={studio.path} tone="dark" />
+            </motion.div>
+          </>
+        )}
+      </ScrollCinema>
       <VoyageCinema f={p.fitness} lang={lang} />
     </section>
   );

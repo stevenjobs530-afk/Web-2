@@ -27,6 +27,7 @@ export default defineConfig({
         appleAppStore: resolve(root, "case-studies/apple-app-store/index.html"),
         earlyCareerWellbeing: resolve(root, "case-studies/early-career-wellbeing/index.html"),
         aiWorkflow: resolve(root, "case-studies/ai-assisted-job-workflow/index.html"),
+        fr21Studio: resolve(root, "case-studies/fr21-studio/index.html"),
         personalTraining: resolve(root, "personal-projects/personal-training/index.html"),
         bydConcept: resolve(root, "byd/index.html"),
         bydResearch: resolve(root, "byd/research/index.html"),
