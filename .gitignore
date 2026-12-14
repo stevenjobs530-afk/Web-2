@@ -4,3 +4,9 @@ dist
 .vite
 .vercel
 .claude
+
+.ref
+HANDOFF.md
+.codex-done
+.codex-last.txt
+CODEX-TASK-*.md
