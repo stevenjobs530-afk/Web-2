@@ -4,76 +4,76 @@ export const samples = [
   {
     id: 1, day: 16, channel: "rednote",
     en: {
-      name: "Tideglass Ampoules", alt: "Three green glass serum bottles on stone",
+      name: "Diamond Ampoules", alt: "Three Fr21 amber ampoules with white caps",
       copy: [
-        "Tideglass serum comes in a trio of glass ampoules.",
-        "Morning light, three green bottles. A closer look at the Tideglass serum trio on the salon shelf.",
-        "Three green bottles in the morning light. Which catches your eye first?",
+        "The Diamond Ampoules come as three amber glass vials.",
+        "Three amber vials on the treatment trolley, each with its own coloured band. A closer look at Fr21's Diamond Ampoules.",
+        "Three amber vials, three coloured bands. Which one would you reach for first?",
       ],
     },
     zh: {
-      name: "潮汐​安瓶​精华", alt: "石台​上的​三瓶​浅绿色​安瓶精华",
+      name: "钻石安瓶", alt: "三支​白盖​的 Fr21 ​棕色​安瓶",
       copy: [
-        "潮汐​安瓶​精华，​三瓶​一组，​玻璃​瓶装。",
-        "清晨​的光落​在三​只浅​绿色​玻璃​瓶上。​一起​看看​美容院​陈列架​上的​潮汐​安瓶​精华。",
-        "晨光里​的三​只浅绿​安瓶，​哪一​只最​先吸引​了你？",
+        "钻石​安瓶，​三支​一组，​棕色​玻璃​瓶装。",
+        "护理​推车​上的​三支​棕色​安瓶，​各有​一条​不同​颜色​的标签带。​一起​近看 ​Fr21 钻石​安瓶。",
+        "三支​棕色​安瓶，​三种​颜色​的标签带。​你会​先拿起​哪一​支？",
       ],
     },
   },
   {
     id: 2, day: 18, channel: "wechat",
     en: {
-      name: "Blue Hour Sheet Mask", alt: "Blue sheet mask sachets arranged in a fan",
+      name: "Moisturising Sheet Mask", alt: "Fr21 sheet mask sachets in white and blue",
       copy: [
-        "Introducing our Blue Hour sheet masks in individual sachets.",
-        "At the end of a salon day, a fan of soft blue sachets sits ready for tomorrow. Meet the Blue Hour sheet mask.",
-        "Blue Hour on the salon shelf. How do you wind down at the end of the day?",
+        "Introducing our moisturising sheet masks in individual sachets.",
+        "At the end of a salon day, the white and blue sachets are stacked ready for tomorrow. Meet the Fr21 sheet mask.",
+        "Sheet masks stacked on the salon shelf. How do you wind down at the end of the day?",
       ],
     },
     zh: {
-      name: "蓝调时​分面膜", alt: "扇形​摆放​的蓝色​独立​包装​面膜",
+      name: "保湿​精华面膜", alt: "白蓝​配色​的 Fr21 ​独立​包装​面膜",
       copy: [
-        "蓝调时​分片​状面膜，​独立​包装。",
-        "美容院​打烊前，​把浅​蓝色​的面膜​一片​片排成​扇形，​为明天​做好​准备。​这是​我们​的蓝调时​分面膜。",
-        "货架​上的​蓝调时​分面​膜已​摆好。​忙完​一天，​你会​怎样​放松？",
+        "保湿​精华面膜，​独立​包装。",
+        "美容院​打烊前，​白蓝​相间​的面膜​一片​片叠好，​为明天​做准备。​这是​ Fr21 ​保湿​精华面膜。",
+        "货架上​的面膜​已经​叠好。​忙完​一天，​你会​怎样​放松？",
       ],
     },
   },
   {
     id: 3, day: 21, channel: "rednote",
     en: {
-      name: "Petal Mist Toner", alt: "A pink toner bottle with a pump",
+      name: "Moisture Essence", alt: "A clear Fr21 dropper bottle with a white dropper",
       copy: [
-        "Petal Mist is a pink toner in a pump bottle.",
-        "A blush of pink on the salon counter. The afternoon sun shines through a bottle of Petal Mist toner.",
-        "Petal Mist in the afternoon sun. What colour would you call this shade of pink?",
+        "Moisture Essence comes in a clear dropper bottle.",
+        "Afternoon light through a clear bottle on the salon counter. A closer look at the Fr21 Moisture Essence.",
+        "A clear bottle in the afternoon light. What would you call this shade of blue?",
       ],
     },
     zh: {
-      name: "花雾柔肤水", alt: "带按​压泵​的粉色​柔肤水",
+      name: "水分​安瓶​精华", alt: "白色​滴头​的 Fr21 ​透明​精华瓶",
       copy: [
-        "花雾柔​肤水，​粉色​水体，​按压​泵瓶装。",
-        "午后​阳光​穿过​花雾​柔肤水​的瓶身，​在美容院​的台面​上投下​一抹​粉色。",
-        "午后​的花雾​柔肤水。​你会​给这​抹粉色​取什么​名字？",
+        "水分​安瓶​精华，​透明滴​管瓶装。",
+        "午后​的阳光​穿过​透明​瓶身，​落在​美容院​的台面​上。​一起​近看 ​Fr21 水分​安瓶​精华。",
+        "午后​阳光里​的透明瓶。​你会​怎么​形容​这抹​浅蓝？",
       ],
     },
   },
   {
     id: 4, day: 23, channel: "wechat",
     en: {
-      name: "Dune Modelling Mask", alt: "An open jar of mask powder with a wooden scoop",
+      name: "Hydrating Essence Cream", alt: "A frosted Fr21 cream jar with a white lid",
       copy: [
-        "Dune is a modelling mask powder in a jar.",
-        "Before the first appointment, a wooden scoop rests beside an open jar of Dune. A close look at the fine modelling mask powder.",
-        "A wooden scoop and a jar of Dune. What would you like to see from our treatment room next?",
+        "Hydrating Essence Cream comes in a 50 g jar.",
+        "Before the first appointment, a frosted jar sits ready on the treatment bed. A closer look at the Fr21 Hydrating Essence Cream.",
+        "A frosted jar before the first appointment. What would you like to see from our treatment room next?",
       ],
     },
     zh: {
-      name: "沙丘软膜粉", alt: "一罐​打开​的软膜粉​和木勺",
+      name: "沁润​保湿​精华霜", alt: "白盖​磨砂​的 Fr21​ 面​霜罐",
       copy: [
-        "沙丘软​膜粉，​罐装。",
-        "第一​位客人​到店前，​木勺​和打开​的沙丘​软膜粉​已经​摆上​了护理台。​凑近​看看​细腻​的粉末。",
-        "一把​木勺，​一罐​沙丘软​膜粉。​下次​想看​护理室​里的​什么？",
+        "沁润​保湿​精华霜，​50 克​罐装。",
+        "第一​位客人​到店前，​磨砂面​霜罐​已经​摆上​护理台。​一起​近看 ​Fr21 沁润​保湿​精华霜。",
+        "第一​位客人​到店前​的一​罐面霜。​下次​想看​护理室​里的​什么？",
       ],
     },
   },
@@ -90,7 +90,7 @@ export function dateLabel(post: Sample, lang: Language) {
 
 export const labels = {
   en: {
-    demo: "Demo · Fictional data", reset: "Reset", calendar: "Publishing calendar", month: "December 2026",
+    demo: "Demo · Real product photos, sample posts", reset: "Reset", calendar: "Publishing calendar", month: "December 2026",
     client: "Client", vendor: "Vendor desk", images: "Images", copy: "Copy", approve: "Approve",
     changes: "Suggest changes", approved: "Approved", review: "Awaiting review", revise: "Changes requested",
     pending: "Awaiting vendor confirmation", open: "Open vendor desk", confirm: "Confirm for client review",
@@ -103,7 +103,7 @@ export const labels = {
     caption: "Salon collection", start: "Open a post to review it.", local: "Changes stay in this demo.",
   },
   zh: {
-    demo: "交互​演示 · 虚构​数据", reset: "重置", calendar: "发布日历", month: "2026 年​ 12 月",
+    demo: "交互​演示 · 实拍​产品图，⁠示例​帖子", reset: "重置", calendar: "发布日历", month: "2026 年​ 12 月",
     client: "甲方", vendor: "乙方​工作台", images: "图片", copy: "文案", approve: "通过",
     changes: "有修改​建议", approved: "已通过", review: "待审核", revise: "已提修​改建议",
     pending: "等待乙​方确认", open: "进入​乙方​工作台", confirm: "确认​并交给​甲方​审核",

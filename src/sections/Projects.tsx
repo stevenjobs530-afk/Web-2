@@ -288,8 +288,8 @@ export function Projects({ t, lang }: { t: Content; lang: Lang }) {
       <ScrollCinema id="project-fr21-studio">
         {({ copyStyle, fadeStyle }) => (
           <>
-            <img className="cinema__video cinema__still" src={asset("media/fr21-studio/demo-1.jpg")}
-              alt="" loading="lazy" decoding="async" style={{ objectPosition: "50% 57%" }} />
+            <img className="cinema__video cinema__still" src={asset("media/fr21-studio/vials-card.webp")}
+              alt="" loading="lazy" decoding="async" style={{ objectPosition: "78% 50%" }} />
             <div className="cinema__shade" aria-hidden="true" style={{ backgroundColor: "rgba(6, 30, 29, .26)" }} />
             <motion.div className="cinema__copy" style={copyStyle}>
               <p className="mono-label mono-label--dark">

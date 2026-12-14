@@ -3,7 +3,9 @@ export type Language = "en" | "zh";
 // Set either value to an empty string to omit the company name from that edition.
 const CLIENT_NAME = { en: "Jiangnan Fengran Co., Ltd.", zh: "江南枫然​有限​公司" };
 
-export const photo = (id: number) => `${import.meta.env.BASE_URL}media/fr21-studio/demo-${id}.jpg`;
+const media = `${import.meta.env.BASE_URL}media/fr21-studio/`;
+export const photo = (id: number) => `${media}demo-${id}.webp`;
+export const still = (name: "vials-hero" | "vials-group") => `${media}${name}.webp`;
 
 export const story = {
   en: {
@@ -12,10 +14,12 @@ export const story = {
     back: "Back to Portfolio", nav: "Case study navigation", switch: "Switch to Chinese",
     links: ["Workflow", "Demo", "Delivery"],
     intro: "Which draft did the client approve? I built a shared workspace where a skincare brand can answer that question for every image and caption.",
+    heroAlt: "Five Fr21 ampoule vials with orange, purple, green, blue and black caps. Studio photo of the real products.",
+    flowAlt: "Fr21 amber ampoules above five clear vials. Studio photo of the real products.",
     tryDemo: "Try the demo", process: "Follow a post",
     role: "Client collaboration platform", dates: "December 2026 – present",
     context: "01 / The brief", heading: "A photo and a caption can have different answers.",
-    client: `Fr21 is the professional skincare brand of a Sino-Korean company${CLIENT_NAME.en ? ", " + CLIENT_NAME.en : ""}. It sells through salons. Under a paid monthly contract, I design the brand’s Xiaohongshu (RedNote) and WeChat content.`,
+    client: `Fr21 is the professional skincare brand of ${CLIENT_NAME.en ? CLIENT_NAME.en + ", a" : "a"} Sino-Korean company. It sells through salons. Under a paid monthly contract, I design the brand’s Xiaohongshu (RedNote) and WeChat content.`,
     problem: "We used WeChat for product photos, drafts and approvals. Chat compressed the photos. As new versions arrived, earlier drafts got lost and it became hard to tell which version the client had approved.",
     decision: "I made the post the unit of work. Each post has a publication date and channel, a comment board and two separate decisions. The client can approve a photo and ask for a new headline without reopening the photo.",
     workflow: "02 / The workflow",
@@ -46,6 +50,8 @@ export const story = {
     back: "返回​作品集", nav: "案例导航", switch: "切换​到英文",
     links: ["协作流程", "交互演示", "项目交付"],
     intro: "甲方​通过​的到底​是哪​一版？​我为​一个​专业​护肤​品牌​搭建​了协作​平台，​让每​篇帖子​的图片​和文案​都有​各自​的审核​记录。",
+    heroAlt: "五支 Fr21 ​安瓶，​瓶盖​分别​为橙、​紫、​绿、​蓝、​黑色。​真实​产品​棚拍。",
+    flowAlt: "三支​ Fr21 ​棕色​安瓶​在上，​五支​透明​安瓶​在下。​真实​产品​棚拍。",
     tryDemo: "体验演示", process: "查看​审核​流程",
     role: "客户​协作​平台", dates: "2026 年​ 12 月​至今",
     context: "01 / ​合作​背景", heading: "图片​可以​定稿，​标题​还要​再改。",

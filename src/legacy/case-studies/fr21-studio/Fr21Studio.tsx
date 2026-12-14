@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { ArrowDown, ArrowLeft, ArrowRight } from "lucide-react";
 import PortfolioBackLink from "../../components/portfolio-back-link";
-import { photo, story, type Language } from "./story";
+import { still, story, type Language } from "./story";
 import Workflow from "./Workflow";
 import StudioDemo from "./StudioDemo";
 import "./studio.scss";
@@ -30,7 +30,7 @@ export default function Fr21Studio({ initialLanguage }: { initialLanguage: Langu
         </button>
       </nav>
       <header className="fr-hero">
-        <img src={photo(1)} alt="" fetchPriority="high" />
+        <img src={still("vials-hero")} alt={t.heroAlt} fetchPriority="high" />
         <div className="fr-wrap">
           <h1>Fr21 <em>Studio</em></h1>
           <p>{t.intro}</p>
